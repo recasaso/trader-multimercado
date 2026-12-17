@@ -12,16 +12,26 @@ Gratis, sin registro, sin API keys. Python 3.8+ solo con la librería estándar.
 
 ## Instalar
 
-En Claude Code, como plugin desde una copia local o un repo:
+Pegá esto en Claude:
 
 ```
-/plugin marketplace add <ruta-o-repo>
+https://github.com/recasaso/trader-multimercado
+
+install skill
+```
+
+En Claude Code, como plugin:
+
+```
+/plugin marketplace add recasaso/trader-multimercado
 /plugin install trader-multimercado@trader-multimercado
 ```
 
 O copiando las carpetas:
 
 ```bash
+git clone https://github.com/recasaso/trader-multimercado.git
+cd trader-multimercado
 cp -r trader-* ~/.claude/skills/          # global
 cp -r trader-* .claude/skills/            # solo este proyecto
 ```
