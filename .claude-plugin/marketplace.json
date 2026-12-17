@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "trader-multimercado",
+  "description": "Trader Multimercado: el formato del day-trader-skill para cualquier mercado, cripto incluida, sin broker",
+  "owner": {"name": "Trader Multimercado"},
+  "plugins": [
+    {
+      "name": "trader-multimercado",
+      "description": "12 skills de trading multimercado (acciones, CEDEARs, cripto, forex, futuros). Investigación y planificación; no ejecuta órdenes.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

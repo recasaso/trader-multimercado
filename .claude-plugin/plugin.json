@@ -1,0 +1,8 @@
+{
+  "name": "trader-multimercado",
+  "description": "12 skills de trading para cualquier mercado (EE.UU., BYMA y CEDEARs, B3, Europa, Asia, cripto, forex y futuros): escáner, noticias, entrada, salida, máquina del tiempo, tamaño, riesgo, ticket manual, alertas, analista y tipo de cambio. Sin broker: nada ejecuta órdenes.",
+  "version": "1.1.0",
+  "license": "MIT",
+  "keywords": ["claude-skills", "trading", "crypto", "cedear", "byma", "multi-market", "risk-management", "monte-carlo"],
+  "skills": "./"
+}
