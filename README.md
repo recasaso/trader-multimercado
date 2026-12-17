@@ -20,6 +20,8 @@ https://github.com/recasaso/trader-multimercado
 install skill
 ```
 
+En claude.ai (web o app de escritorio): descargá [`instalar/trader-multimercado-skill-claude.zip`](instalar/trader-multimercado-skill-claude.zip) y subilo en Configuración > Capacidades > Skills. Es una sola skill que reúne las 12 herramientas.
+
 En Claude Code, como plugin:
 
 ```
