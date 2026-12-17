@@ -20,7 +20,7 @@ https://github.com/recasaso/trader-multimercado
 install skill
 ```
 
-En claude.ai (web o app de escritorio): descargá [`instalar/trader-multimercado-skill-claude.zip`](instalar/trader-multimercado-skill-claude.zip) y subilo en Configuración > Capacidades > Skills. Es una sola skill que reúne las 12 herramientas.
+En claude.ai (web o app de escritorio): descargá [`instalar/trader-multimercado-skill-claude.zip`](instalar/trader-multimercado-skill-claude.zip) y subilo en **Plugins** (barra lateral, o claude.ai/plugins) > **Add** > **Upload plugin**. Si en tu barra lateral todavía ves **Customize**: Customize > Skills > **+** > Create skill > **Upload a skill**. Requiere tener activado "Crear y editar archivos" (ejecución de código) en Configuración. Fuente: [centro de ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), consultado el 17/12/2026. Es una sola skill que reúne las 12 herramientas.
 
 En Claude Code, como plugin:
 
@@ -38,7 +38,7 @@ cp -r trader-* ~/.claude/skills/          # global
 cp -r trader-* .claude/skills/            # solo este proyecto
 ```
 
-En Windows: `xcopy /E /I trader-* %USERPROFILE%\.claude\skills\` o copiá las carpetas a mano. En claude.ai, cada carpeta se puede subir como skill (Configuración > Capacidades > Skills).
+En Windows: `xcopy /E /I trader-* %USERPROFILE%\.claude\skills\` o copiá las carpetas a mano. En claude.ai, usá el zip de `instalar/` (ver arriba).
 
 Sin Claude Code: pegá cualquier `SKILL.md` al inicio de un chat y funciona como modo de trabajo, sin las herramientas de Python.
 
